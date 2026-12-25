@@ -2,6 +2,8 @@
 
 Homemade pickles from Mukerian, Punjab. Designed in Figma by Daljit Kaur, then built as a full-stack store.
 
+**Live website:** https://tangy-jar.vercel.app/
+
 The home page is Nani's terrace in 3D. Move the sun and the light, the shadows and the pickles in the jars change with it. Visitors can also fill a jar of their own: drop in the mango, choose the masala, pour the oil, give it up to 12 days of sun and put a name on the label. Then they can order it.
 
 **Front end:** React, Vite, Three.js (React Three Fiber)
